@@ -2,12 +2,22 @@
 
 All notable changes to `laravel-altcha` will be documented in this file.
 
+## v3.0.0 - 2026-12-24
+
+### What's Changed
+
+* Add 8.5 to test case by @grantholle in https://github.com/grantholle/laravel-altcha/pull/35
+* Drop Laravel 10 and 11, add PHP 8.6 support by @grantholle in https://github.com/grantholle/laravel-altcha/pull/37
+* Update README widget examples for altcha v3 by @troioi-vn in https://github.com/grantholle/laravel-altcha/pull/36
+
+**Full Changelog**: https://github.com/grantholle/laravel-altcha/compare/2.3.0...3.0.0
+
 ## 2.3.0 - 2026-10-05
 
 ### What's Changed
 
-* Bump dependabot/fetch-metadata from 2.5.0 to 3.1.0 by @dependabot[bot] in https://github.com/grantholle/laravel-altcha/pull/29
-* Bump actions/checkout from 6 to 7 by @dependabot[bot] in https://github.com/grantholle/laravel-altcha/pull/31
+* Bump dependabot/fetch-metadata from 2.5.0 to 3.1.0 by @dependabot\[bot\] in https://github.com/grantholle/laravel-altcha/pull/29
+* Bump actions/checkout from 6 to 7 by @dependabot\[bot\] in https://github.com/grantholle/laravel-altcha/pull/31
 * Add opt-in single-use solutions and upgrade to altcha-org/altcha v2 by @troioi-vn in https://github.com/grantholle/laravel-altcha/pull/33
 
 ### New Contributors
@@ -20,7 +30,7 @@ All notable changes to `laravel-altcha` will be documented in this file.
 
 ### What's Changed
 
-* Bump dependabot/fetch-metadata from 2.4.0 to 2.5.0 by @dependabot[bot] in https://github.com/grantholle/laravel-altcha/pull/25
+* Bump dependabot/fetch-metadata from 2.4.0 to 2.5.0 by @dependabot\[bot\] in https://github.com/grantholle/laravel-altcha/pull/25
 * Add Laravel 13 support by @grantholle in https://github.com/grantholle/laravel-altcha/pull/26
 
 ### New Contributors
