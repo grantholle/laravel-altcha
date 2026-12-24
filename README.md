@@ -44,17 +44,19 @@ Out of the box, the package registers a `/altcha-challenge` endpoint to use you 
 
 ## Frontend
 
-Following the [frontend integration](https://altcha.org/docs/website-integration), use the following snippet to get a challenge:
+Following the [frontend integration](https://altcha.org/docs/integration/widget/), use the following snippet to get a challenge:
 
 ```html
-<altcha-widget challengeurl="/altcha-challenge"></altcha-widget>
+<altcha-widget challenge="/altcha-challenge"></altcha-widget>
 ```
+
+The examples here are for v3 of the `altcha` npm package. On v1 or v2, use `challengeurl` instead of `challenge`.
 
 Implementation will be different given your frontend, but here's an example Vue component to use:
 
 ```vue
 <template>
-  <altcha-widget challengeurl="/altcha-challenge" @statechange="stateChanged"></altcha-widget>
+  <altcha-widget challenge="/altcha-challenge" @statechange="stateChanged"></altcha-widget>
 </template>
 
 <script setup>
